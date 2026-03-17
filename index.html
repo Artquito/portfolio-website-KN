@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artquito's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <h1 class="logo">Art</h1>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+          ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button id="theme-toggle" class="theme-btn">🌙</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero container">
+      <div class="hero-text">
+        <h2>Hello, I'm <span>Artquito Lahama</span></h2>
+        <p>
+          I am an aspiring IT teacher with an interest in Python programming,
+          web development, and creating interactive learning experiences for
+          students.
+        </p>
+        <a href="#projects" class="btn">View My Projects</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/headshot.png" alt="Profile Picture" />
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>
+        Art is a passionate programmer with a strong enthusiasm for learning and
+        continuous improvement. During his four years at university, he gained
+        hands-on experience developing web applications and IoT projects. After
+        two years in academia, he is now pivoting into a professional developer
+        role with a clear goal, that is to build well-crafted applications. Art
+        sets high standards for his work and consistently strives to deliver
+        high-quality solutions and grow both his skill set and expertise.
+      </p>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">Responsive Design</div>
+        <div class="skill-card">Problem Solving</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Discount Calculator GUI</h3>
+          <p>
+            A Python application that calculates the total price after applying
+            discount rates and quantity input. Designed with a simple GUI for
+            easy use.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio website built using HTML, CSS, and
+            JavaScript to showcase profile information, projects, and contact
+            details.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Student Record System Concept</h3>
+          <p>
+            A sample project idea for managing student records, grades, and
+            attendance in a user-friendly interface for classroom use.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>If you would like to get in touch, feel free to contact me:</p>
+      <div class="contact-box">
+        <p><strong>Email:</strong> lahama.art@gmail.com</p>
+        <p><strong>Phone:</strong> +62 895-355-198065</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Artquito Lahama | Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
